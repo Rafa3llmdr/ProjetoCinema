@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="flatlaf-3.4.1 (2)">
+    <CLASSES />
+    <JAVADOC />
+    <NATIVE>
+      <root url="jar://$PROJECT_DIR$/src/lib/flatlaf-3.4.1.jar!/" />
+    </NATIVE>
+    <SOURCES />
+  </library>
+</component>
