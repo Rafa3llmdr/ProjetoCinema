@@ -53,14 +53,19 @@ O sistema já vem com dados pré-carregados para facilitar os testes e a demonst
 ## 🖼️ Telas da Aplicação
 
 **Tela de Login**
+
 *<img src="docs\imagens\TelaLogin.png" width="600"/>*
 
 **Tela de Cadastro**
+
 *<img src="docs\imagens\TelaCadastro.png" width="600"/>*
 
 **Painel do Administrador**
+
 *<img src="docs\imagens\GerenciarSessoesa.png" width="800"/>*
+
 *<img src="docs\imagens\GerenciadorFilme.png" width="800"/>*
 
 **Portal do Cliente**
+
 *<img src="docs\imagens\FilmeEmCartaz.png" width="800"/>*
